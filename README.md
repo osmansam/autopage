@@ -41,3 +41,4 @@ The new generator endpoint is `POST /card-sets/:id/generate` with a body like:
 - username: `admin`
 - password: `admin123`
 # autopage
+# autopage
